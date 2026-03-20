@@ -1,0 +1,17 @@
+# UI
+streamlit==1.32.2
+
+# Data
+pandas
+sqlalchemy
+mysql-connector-python
+
+# LangChain Modern Stack (Do NOT pin core separately)
+langchain==0.2.16
+langchain-openai==0.1.25
+
+# OpenAI
+openai
+
+# Env support
+python-dotenv
